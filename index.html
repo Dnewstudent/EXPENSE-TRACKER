@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Expense Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <!-- Header -->
+  <div class="header">
+    <div class="profile">
+      <div class="avatar" id="avatar">M</div>
+      <div class="profile-text">
+        <span class="welcome-label">Welcome back,</span>
+        <input class="profile-name-input" id="profileName" type="text" value="Michael" maxlength="20" placeholder="Your name">
+      </div>
+    </div>
+    <button class="settings-btn" id="settingsBtn" title="Settings">&#9881;</button>
+  </div>
+
+  <!-- Title -->
+  <h1 class="app-title">My Expense Tracker</h1>
+
+  <!-- Motto -->
+  <div class="motto">
+    <span>Track every Naira, achieve each goal</span>
+  </div>
+
+  <!-- Income -->
+  <div class="income-section">
+    <label>Total Income</label>
+    <span class="naira-sign">&#8358;</span>
+    <input type="text" id="incomeInput" placeholder="0.00">
+  </div>
+
+  <!-- Add Expense -->
+  <div class="add-expense">
+    <h3>Add New Expense</h3>
+    <div class="expense-input-row">
+      <div class="expense-field">
+        <label>Expense Name</label>
+        <input type="text" id="expenseNameInput" placeholder="e.g. Groceries, Transport">
+      </div>
+      <div class="expense-field">
+        <label>Amount (&#8358;)</label>
+        <input type="text" id="expenseAmountInput" placeholder="e.g. 5,000">
+      </div>
+      <button class="add-btn" id="addExpenseBtn">+ Add</button>
+    </div>
+  </div>
+
+  <!-- Summary -->
+  <div class="summary">
+    <div class="summary-card income-card">
+      <div class="label">Total Income</div>
+      <div class="value" id="totalIncomeDisplay">&#8358;0.00</div>
+    </div>
+    <div class="summary-card expense-card">
+      <div class="label">Total Expenses</div>
+      <div class="value" id="totalExpenseDisplay">&#8358;0.00</div>
+    </div>
+    <div class="summary-card balance-card">
+      <div class="label">Remaining Balance</div>
+      <div class="value" id="remainingBalanceDisplay">&#8358;0.00</div>
+    </div>
+  </div>
+
+  <!-- Expense List -->
+  <div class="expense-list-section">
+    <div class="expense-list-header">
+      <h3>Expenses</h3>
+      <span class="expense-count" id="expenseCount">0 items</span>
+    </div>
+    <div id="expenseList">
+      <div class="empty-state">No expenses yet. Add one above!</div>
+    </div>
+  </div>
+</div>
+
+<!-- Settings Panel -->
+<div class="settings-panel" id="settingsPanel">
+  <div class="settings-content">
+    <button class="settings-close" id="settingsClose">&times;</button>
+    <h2>Settings</h2>
+    <div class="settings-row">
+      <span>Dark Mode</span>
+      <label class="toggle-switch">
+        <input type="checkbox" id="darkModeToggle">
+        <span class="toggle-slider"></span>
+      </label>
+    </div>
+    <div class="settings-row">
+      <span>Reset All Data</span>
+      <button class="reset-btn" id="resetDataBtn">Reset</button>
+    </div>
+  </div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
